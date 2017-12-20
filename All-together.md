@@ -303,6 +303,8 @@ void loop() {
 
 ```
 
+You can try to make buzzer sound without delay and use switch case to add more behaviour of buzzWire game.
+
 
 
 
