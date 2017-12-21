@@ -287,13 +287,13 @@ void setup() {
 
 void loop() {
   bool buttonState = digitalRead(2);  // store current state of pin 12
-  if(buttonState == 0){
+  if(buttonState == 1){
      sweeper.Update();
      led1.Update();
      led2.Update();
      led3.Update();
   }else{
-     sweeper.detach();
+     sweeper.Detach();
      tone(buzzer, 1000); // Send 1KHz sound signal...
      delay(1000);        // ...for 1 sec
      noTone(buzzer);     // Stop sound...
