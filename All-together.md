@@ -281,13 +281,13 @@ void setup() {
   // put your setup code here, to run once:
   pinMode(buttonPin, INPUT_PULLUP);      // Push-Button On Bread Board
   pinMode(buzzer, OUTPUT); // Set buzzer - pin 10 as an output
-  sweeper.Attach(9);
   
 }
 
 void loop() {
   bool buttonState = digitalRead(2);  // store current state of pin 12
   if(buttonState == 1){
+     sweeper.Attach(9);
      sweeper.Update();
      led1.Update();
      led2.Update();
