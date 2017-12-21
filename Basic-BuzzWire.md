@@ -2,7 +2,7 @@ Welcome to the buzzWire wiki!
 
 **Basic practice for making buzzwire project**
 
-source code link: [basic_buzzWire_winter.ino](https://github.com/skyrockprojects/buzzWire/blob/master/1.basic_buzzWire_winter.ino)
+source code link: [basic_buzzWire_winter.ino](https://github.com/skyrockprojects/buzzWire/blob/master/1_basic_buzzWire_winter.ino)
 
 1. Control LED light by arduino
 ![](https://www.arduino.cc/en/uploads/Tutorial/ExampleCircuit_bb.png)
