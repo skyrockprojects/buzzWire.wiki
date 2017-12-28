@@ -286,7 +286,7 @@ void setup() {
 
 void loop() {
   bool buttonState = digitalRead(2);  // store current state of pin 12
-  if(buttonState == 0){
+  if(buttonState == 1){
      sweeper.Attach(9);
      sweeper.Update();
      led1.Update();
